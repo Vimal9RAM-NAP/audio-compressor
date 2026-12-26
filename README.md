@@ -1,4 +1,7 @@
-# AUDISSOR – Audio Compressor
+<div align="center">
+  <img src="assets/logo-banner6.png" alt="AUDISSOR — Compress, Convert, Amplify" width="100%">
+</div>
+
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
 ![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
@@ -7,8 +10,9 @@
 ![Canvas API](https://img.shields.io/badge/Canvas_API-E34F26?style=flat-square&logo=html5&logoColor=white)
 ![Browser Based](https://img.shields.io/badge/Browser--Based-4285F4?style=flat-square&logo=googlechrome&logoColor=white)
 
-*AUDISSOR is a browser-based audio compression tool that converts audio files into MP3 format. It provides adjustable bitrate and channel settings, waveform visualization, audio preview, and compression statistics through a clean, responsive interface.
-The application uses the Web Audio API for audio decoding and LAME.js for MP3 encoding, allowing audio processing directly in the browser.*
+***AUDISSOR*** *is a browser-based audio compression tool that converts audio files into MP3 format. It provides adjustable bitrate and channel settings, waveform visualization, audio preview, and compression statistics through a clean, responsive interface.*
+
+*The application uses the Web Audio API for audio decoding and LAME.js for MP3 encoding, allowing audio processing directly in the browser.*
 
 ## Features
 
@@ -43,7 +47,7 @@ The application uses the Web Audio API for audio decoding and LAME.js for MP3 en
 
 ## Supported Input Formats
 
-The application accepts common audio formats, including:
+The application accepts co*mmon audio formats, including:*
 
 - MP3
 - WAV
@@ -52,7 +56,7 @@ The application accepts common audio formats, including:
 - FLAC
 - AAC
 
-Actual decoding support depends on the browser's Web Audio API implementation.
+*Actual decoding support depends on the browser's Web Audio API implementation.*
 
 ## Running Locally
 
@@ -70,7 +74,7 @@ Actual decoding support depends on the browser's Web Audio API implementation.
 
 3. Open `index.html` in a modern browser.
 
-No backend server or installation process is required for the basic application.
+*No backend server or installation process is required for the basic application.*
 
 ## Project Structure
 
